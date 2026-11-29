@@ -1,7 +1,6 @@
 .pf-marquee .pf-track { display: flex; width: max-content; }
 .pf-marquee .pf-track > * { flex: 0 0 auto; }
 .pf-marquee.is-on .pf-track { animation: pf-marquee var(--pf-speed) linear infinite; }
-.pf-marquee--rev.is-on .pf-track { animation-direction: reverse; }
 @keyframes pf-marquee { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .pf-marquee.is-on .pf-track { animation: none; transform: none; }

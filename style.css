@@ -214,9 +214,6 @@
 .flow__tag { left: var(--gutter); bottom: auto; top: -0.8em; translate: 0 0; z-index: 3; font-size: calc(var(--fs-ui) * 1.25); padding: var(--box-py) var(--box-px-l); rotate: -3deg; }
 .flow--off .flow__tag { left: auto; right: var(--gutter); }
 .flow--off .pf-reel.is-on .pf-track { animation-direction: reverse; }
-
-.flow__il { width: auto; height: calc(100% - 0.1em); bottom: 0.4em; z-index: 3; }
-.flow__il--b { left: 2%; }
 .life__close { text-align: center; }
 .wish {
   position: relative;

@@ -1,0 +1,16 @@
+.pf-reel .pf-track { display: flex; width: max-content; height: 100%; }
+
+.pf-reel .pf-img {
+  flex: 0 0 auto;
+  width: calc(var(--pf-h) * 4 / 3);
+  height: var(--pf-h);
+  margin-right: var(--pf-gap);
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: var(--shadow-soft);
+}
+.pf-reel.is-on .pf-track { animation: pf-reel var(--pf-speed) linear infinite; }
+@keyframes pf-reel { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .pf-reel.is-on .pf-track { animation: none; transform: none; }
+}

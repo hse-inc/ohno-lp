@@ -1,0 +1,76 @@
+:root {
+  
+  --color-ink: #1d2a36;          
+  --color-main: #1f6fae;         
+  --color-main-2: #3397da;       
+  --color-accent: #3397da;       
+  --color-accent-2: #1f6fae;     
+  --color-base: #ffffff;         
+  --color-pale: #eaf5fc;         
+  --color-line: #c4d7e6;         
+  --color-on-dark: #ffffff;      
+  --color-on-dark-line: rgb(255 255 255 / 0.6);
+  --color-error: #c8312b;        
+  --color-shadow: rgb(16 52 84 / 0.16);
+  --color-sun: #fdd93e;          
+  --color-mint: #a8e5cc;         
+  --color-mint-pale: #e6f7f0;
+  --color-sun-pale: #fff8d9;
+  --color-photo-ink: rgb(10 30 50 / 0.55); 
+
+  
+  --bg-dark: linear-gradient(160deg, var(--color-main) 0%, var(--color-ink) 100%);
+  --bg-accent: linear-gradient(90deg, var(--color-accent) 0%, var(--color-accent-2) 100%);
+
+  
+  --font-body: "Zen Kaku Gothic New", "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  --font-head: "Zen Kaku Gothic New", "Hiragino Sans", sans-serif;
+  --font-en: "Emblema One", "Zen Kaku Gothic New", sans-serif;
+  
+  --fs-min: 13px;
+  
+  --fs-base: clamp(var(--fs-min), min(2.26dvh, 3.85vw), 15px);
+  --fs-ui: max(var(--fs-min), 13px);   
+  --fs-input: 16px;                     
+  --fw-body: 500;                
+  --ls-body: 0.02em;
+  --lh-body: 1.7;
+  --lh-head: 1.4;
+
+  
+  --col: 480px;                  
+  --header-h: 56px;
+  --gutter: 22px;                
+  
+  --sp-1: 0.45em;                
+  --sp-p: calc(var(--sp-1) * 2); 
+  --sp-h: calc(var(--sp-1) * 3); 
+  --sp-g: calc(var(--sp-1) * 5); 
+  --sp-s: calc(var(--sp-1) * 8); 
+  --pad-y: 1.2em;                
+  
+  --box-py: var(--sp-1);                       
+  --box-px: max(16px, var(--sp-p));            
+  --box-py-l: var(--sp-p);                     
+  --box-px-l: max(16px, var(--sp-h));          
+  --gap-icon: clamp(16px, 1.3em, 24px);        
+  
+  --next-h: 0px;                 
+  --radius-pill: 999px;
+  --radius-s: 6px;
+  --radius-photo: 28px;          
+  --tilt: 4deg;                  
+  --fs-en: clamp(52px, 15vw, 68px);  
+  --fs-ttl: clamp(21px, 6vw, 25px);  
+  --ease-bounce: cubic-bezier(.34,1.56,.64,1);
+  --shadow-soft: 0 0 10px 0 var(--color-shadow);
+  --shadow-column: 0 0 24px 0 var(--color-shadow);
+
+  
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --rise: 32px;                  
+  --dur-in: 600ms;
+  --dur-hover: 300ms;
+}
+
+@media (max-height: 600px) { :root { --pad-y: 0.7em; } }

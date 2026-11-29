@@ -468,8 +468,8 @@
   color: var(--color-ink);
 }
 
-.job__head { display: grid; grid-template-columns: minmax(0, 0.62fr) minmax(0, 1fr); gap: var(--sp-g); align-items: center; }
-.job__head .bubble { text-align: left; font-weight: 500; word-break: keep-all; font-size: max(var(--fs-min), calc(var(--fs-base) * 0.9)); padding-inline: var(--box-px); }
+.job__head { display: grid; grid-template-columns: minmax(0, 0.5fr) minmax(0, 1fr); gap: var(--sp-g); align-items: center; }
+.job__head .bubble { text-align: center; font-weight: 500; word-break: keep-all; font-size: max(var(--fs-min), calc(var(--fs-base) * 0.9)); padding-inline: var(--box-px); }
 .job__photo { aspect-ratio: 4 / 3; rotate: 4deg; height: auto; max-height: 20dvh; }
 .job { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--sp-1); }
 .job__i {

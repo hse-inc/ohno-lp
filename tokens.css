@@ -43,7 +43,7 @@
   --header-h: 56px;
   --gutter: 22px;                
   
-  --sp-1: 0.38em;                
+  --sp-1: clamp(0.38em, calc(1.6dvh - 4.5px), 0.9em);                
   --sp-p: calc(var(--sp-1) * 2); 
   --sp-h: calc(var(--sp-1) * 3); 
   --sp-g: calc(var(--sp-1) * 5); 
@@ -62,7 +62,7 @@
   --radius-photo: 28px;          
   --tilt: 4deg;                  
   --fs-en: clamp(52px, 15vw, 68px);  
-  --fs-ttl: clamp(21px, 6vw, 25px);  
+  --fs-ttl: clamp(21px, min(6.2vw, 3.6dvh), 27px);  
   --ease-bounce: cubic-bezier(.34,1.56,.64,1);
   
   --line-pop: 2.5px solid var(--color-ink);

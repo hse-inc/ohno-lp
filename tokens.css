@@ -1,10 +1,10 @@
 :root {
   
   --color-ink: #1d2a36;          
-  --color-main: #1f6fae;         
+  --color-main: #185c91;         
   --color-main-2: #3397da;       
-  --color-accent: #3397da;       
-  --color-accent-2: #1f6fae;     
+  --color-accent: #1f6fae;       
+  --color-accent-2: #185c91;     
   --color-base: #ffffff;         
   --color-pale: #eaf5fc;         
   --color-line: #c4d7e6;         
@@ -61,7 +61,7 @@
   --radius-s: 6px;
   --radius-photo: 28px;          
   --tilt: 4deg;                  
-  --fs-en: clamp(52px, 15vw, 68px);  
+  --fs-en: clamp(40px, min(15vw, 8.4dvh), 68px);  
   --fs-ttl: clamp(21px, min(6.2vw, 3.6dvh), 27px);  
   --ease-bounce: cubic-bezier(.34,1.56,.64,1);
   

@@ -197,14 +197,14 @@
 .flow {
   position: relative;
   margin-inline: calc(var(--gutter) * -1);
-  padding: calc(var(--sp-h) + 0.6em) 0 var(--sp-1);
+  padding: calc(var(--sp-p) + 0.6em) 0 var(--sp-1);
   background: color-mix(in srgb, var(--color-main-2) 18%, var(--color-base));
   border-block: var(--line-pop);
 }
 .flow--off { background: color-mix(in srgb, var(--color-sun) 45%, var(--color-base)); }
 .flow .pf-img { filter: saturate(0.6); }
 .flow--off .pf-img { filter: saturate(1.2); }
-.flow__reel { --pf-h: clamp(50px, 8.8dvh, 104px); --pf-speed: 30s; --pf-gap: 12px; padding-block: var(--sp-1); }
+.flow__reel { --pf-h: clamp(42px, 6.8dvh, 84px); --pf-speed: 30s; --pf-gap: 12px; padding-block: var(--sp-1); }
 .flow__reel .pf-img { border-radius: 26px 26px 26px 8px; box-shadow: none; }
 .flow__reel .pf-img:nth-child(odd) { rotate: -3deg; translate: 0 -4px; }
 .flow__reel .pf-img:nth-child(even) { rotate: 3deg; translate: 0 4px; border-radius: 8px 26px 26px 26px; }
@@ -215,24 +215,45 @@
 .flow__il { width: 16%; bottom: -14%; z-index: 3; }
 .flow__il--a { right: 4%; }
 .flow__il--b { left: 3%; width: 20%; bottom: -24%; }
-.life__wish { text-align: center; }
-.checks { list-style: none; display: inline-flex; flex-direction: column; gap: 0; text-align: left; }
-.checks__i { display: flex; align-items: center; gap: var(--sp-1); font-weight: 700; line-height: var(--lh-head); }
-.checks__i::before {
-  content: "✓";
-  flex: 0 0 1.4em;
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--color-sun);
-  border: 2px solid var(--color-ink);
-  font-weight: 900;
-  font-size: 0.85em;
-  line-height: 1;
-  color: var(--color-ink);
-}
 .life__close { text-align: center; }
+.wish {
+  position: relative;
+  padding: calc(var(--sp-1) + 0.7em) var(--sp-p) var(--sp-p);
+  border: var(--line-pop);
+  border-radius: var(--radius-photo);
+  background: var(--color-base);
+  box-shadow: var(--shadow-pop-s);
+}
+.wish__hd {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  translate: -50% -55%;
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: var(--fs-ui);
+  line-height: 1;
+  padding: var(--box-py) var(--box-px);
+  color: var(--color-base);
+  background: var(--color-main);
+  border: var(--line-pop);
+  border-radius: var(--radius-pill);
+}
+.wish__list { list-style: none; display: flex; flex-direction: column; gap: 0.3em; }
+.wish__i {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-p);
+  padding: 0.2em var(--box-px);
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  line-height: var(--lh-head);
+  background: var(--color-mint-pale);
+}
+.wish__i:nth-child(2) { background: var(--color-sun-pale); }
+.wish__i:nth-child(3) { background: color-mix(in srgb, var(--color-main-2) 14%, var(--color-base)); }
+.wish__il { flex: 0 0 auto; width: auto; height: 2em; }
+.life__no { font-size: 1.25em; line-height: var(--lh-head); color: var(--color-ink); }
 
 .pg-local .body, .pg-off .body, .pg-work .body, .pg-job > .page__inner > .body, .pg-co .body { text-align: center; }
 .local__en { position: relative; z-index: 2; font-size: calc(var(--fs-en) * 0.7); margin-bottom: -0.42em; }
@@ -510,14 +531,18 @@
   .pg-sky .body, .talks__i { font-size: max(var(--fs-min), calc(var(--fs-base) * 0.88)); }
   .sky__hd2 { font-size: 1em; }
   .co__hd { font-size: calc(var(--fs-ttl) * 0.86); }
-  .pg-life .en-big { font-size: calc(var(--fs-en) * 0.46); }
-  .flow__reel { --pf-h: clamp(46px, 7.6dvh, 70px); }
+  .pg-life .en-big { display: none; }
+  .life__no { font-size: 1.1em; }
+  .flow__reel { --pf-h: clamp(40px, 6.4dvh, 60px); }
+  .wish__i { font-size: max(var(--fs-min), calc(var(--fs-base) * 0.94)); }
   .flow { padding-top: calc(var(--sp-p) + 0.6em); }
   .pg-life .bubble { padding-block: var(--sp-1); }
 }
 
 @media (max-height: 600px) {
-  .pg-life .en-big { display: none; }
+  .wish__i { padding-block: 0.1em; }
+  .pg-life .page__inner { gap: var(--sp-1); }
+  .wish__il { height: 1.7em; }
   .sky__card { width: min(54%, 19dvh); }
   .pg-sky .page__inner { gap: var(--sp-1); }
   .hol__reel { --pf-h: clamp(48px, 9dvh, 70px); padding-block: var(--sp-1); }

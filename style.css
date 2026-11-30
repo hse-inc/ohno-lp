@@ -206,7 +206,7 @@
 .flow--off { background: color-mix(in srgb, var(--color-sun) 45%, var(--color-base)); }
 .flow .pf-img { filter: saturate(0.6); }
 .flow--off .pf-img { filter: saturate(1.2); }
-.flow__reel { --pf-h: clamp(42px, 6.8dvh, 84px); --pf-speed: 30s; --pf-gap: 12px; padding-block: 0.25em; }
+.flow__reel { --pf-h: clamp(42px, 6.8dvh, 84px); --pf-speed: 60s; --pf-gap: 12px; padding-block: 0.25em; }
 .flow__reel .pf-img { border-radius: 26px 26px 26px 8px; box-shadow: none; }
 .flow__reel .pf-img:nth-child(odd) { rotate: -3deg; translate: 0 -4px; }
 .flow__reel .pf-img:nth-child(even) { rotate: 3deg; translate: 0 4px; border-radius: 8px 26px 26px 26px; }
